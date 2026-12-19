@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 260px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #181818;
+      color: #ffffff;
+      margin: 0;
+    }
+    h2 {
+      font-size: 15px;
+      margin: 0 0 14px 0;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #303030;
+    }
+    .option {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+    .option:last-child { margin-bottom: 0; }
+    .optionDescription { max-width: 185px; line-height: 1.3; }
+    
+    /* Estilo do Toggle Switch */
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 38px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: #555;
+      transition: .2s;
+      border-radius: 20px;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 14px;
+      width: 14px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: .2s;
+      border-radius: 50%;
+    }
+    input:checked + .slider { background-color: #679631; }
+    input:checked + .slider:before { transform: translateX(18px); }
+  </style>
+</head>
+<body>
+  <h2>AutoShorts - Settings</h2>
+
+  <div class="option">
+    <span class="optionDescription">Auto scroll</span>
+    <label class="switch">
+      <input type="checkbox" id="active">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="option">
+    <span class="optionDescription">Floating button</span>
+    <label class="switch">
+      <input type="checkbox" id="showFloatingButton">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="option">
+    <span class="optionDescription">Stop auto scroll when Comments Panel is open</span>
+    <label class="switch">
+      <input type="checkbox" id="pauseOnComments">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
