@@ -54,6 +54,8 @@ You may want to pin the extension.
 ├── manifest.json       # Extension configuration and permissions (Manifest V3)
 ├── popup.html          # Settings popup UI
 ├── popup.js            # Local preference storage logic (storage.local)
+├── PRIVACY.js          # Privacy Policy
+├── LICENSE             # MIT License
 └── README.md           # Project documentation
 ```
 
