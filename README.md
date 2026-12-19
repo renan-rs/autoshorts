@@ -1,4 +1,4 @@
-# 🎬 Auto Scroll YouTube Shorts
+# 🎬 AutoShorts - Scroll YouTube Shorts
 
 A lightweight, open-source browser extension (**Chrome, Edge, and Firefox**) that automatically scrolls to the next YouTube Short as soon as the current video finishes playing completely.
 
@@ -42,7 +42,7 @@ Click the extension icon in your browser toolbar to configure:
 * **Show floating button on screen:** Show or hide the quick toggle button (`Auto Scroll: ON / OFF`) in the bottom-right corner of the Shorts player.
 * **Pause when comments are open:** Prevent the video from advancing while the comments section is expanded.
 
-I suggest pin the extension.
+You may want to pin the extension.
 
 ---
 
