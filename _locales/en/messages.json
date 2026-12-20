@@ -1,0 +1,31 @@
+{
+  "appTitle": {
+    "message": "AutoShorts for YouTube",
+    "description": "The title of the application"
+  },
+  "popupTitle":{
+    "message": "AutoShorts - Settings",
+    "description": "The title of the settings popup"
+  },
+  "lblConfigAutoScroll":{
+    "message": "Auto scroll",
+    "description": "The label of the enable/disable auto scroll setting"
+  },
+  "lblConfigFloatingButton": {
+    "message": "Floating button",
+    "description": "The label of the Floating Button setting"
+  },
+  "lblConfigCommentsStopScroll": {
+    "message": "Stop auto scroll when Comments Panel is open",
+    "description": "The label of the Comments Panel setting"
+  },
+  "floatingButtonOn": {
+    "message": "Auto Scroll: ON",
+    "description": "The label of the Floating Button when ON"
+  },
+  "floatingButtonOff": {
+    "message": "Auto Scroll: OFF",
+    "description": "The label of the Floating Button when OFF"
+  }
+
+}

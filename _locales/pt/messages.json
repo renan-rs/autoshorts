@@ -1,0 +1,31 @@
+{
+  "appTitle": {
+    "message": "AutoShorts para YouTube",
+    "description": "O título da aplicação"
+  },
+  "popupTitle":{
+    "message": "AutoShorts - Configuração",
+    "description": "O título da janela de configuração"
+  },
+  "lblConfigAutoScroll":{
+    "message": "Rolar automaticamente",
+    "description": "O texto da configuração de rolar automaticamente"
+  },
+  "lblConfigFloatingButton": {
+    "message": "Botão flutuante",
+    "description": "O texto da configuração de exibir ou não o botão flutuante"
+  },
+  "lblConfigCommentsStopScroll": {
+    "message": "Parar rolagem automática quando a janela de comentários estiver aberta",
+    "description": "O texto da configuração de desligar o auto scroll quando a janela de comentários está aberta"
+  },
+  "floatingButtonOn": {
+    "message": "Rolar automaticamente: LIGADO",
+    "description": "O texto do Botão Flutuante quando o auto estiver ligado"
+  },
+  "floatingButtonOff": {
+    "message": "Rolar automaticamente: DESLIGADO",
+    "description": "O texto do Botão Flutuante quando o auto estiver desligado"
+  }
+
+}
