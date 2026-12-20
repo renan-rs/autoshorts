@@ -3,6 +3,10 @@
     "message": "AutoShorts for YouTube",
     "description": "The title of the application"
   },
+  "appDescription": {
+    "message": "Auto Scroll YouTube Shorts videos.",
+    "description": "The description of the application"
+  },
   "popupTitle":{
     "message": "AutoShorts - Settings",
     "description": "The title of the settings popup"

@@ -3,9 +3,13 @@
     "message": "AutoShorts para YouTube",
     "description": "O título da aplicação"
   },
+  "appDescription": {
+    "message": "Role automaticamente os vídeos do YouTube Shorts",
+    "description": "A descrição da aplicação"
+  },
   "popupTitle":{
-    "message": "AutoShorts - Configuração",
-    "description": "O título da janela de configuração"
+    "message": "AutoShorts - Configurações",
+    "description": "O título da janela de configurações"
   },
   "lblConfigAutoScroll":{
     "message": "Rolar automaticamente",
