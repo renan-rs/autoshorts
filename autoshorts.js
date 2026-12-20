@@ -67,7 +67,7 @@ function refreshFloatingButton(){
     }
 
     // Update floating button style activate/deactivate
-    const floatingButtonText = config.active ? "Auto Scroll: ON": "Auto Scroll: OFF";
+    const floatingButtonText = config.active ? chrome.i18n.getMessage("floatingButtonOn") : chrome.i18n.getMessage("floatingButtonOff");
     if(button.textContent !== floatingButtonText){
         button.textContent = floatingButtonText;
         button.style.backgroundColor = config.active ? "#679631" : "#272727";
