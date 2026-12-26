@@ -1,6 +1,6 @@
-# 🎬 AutoShorts - Scroll YouTube Shorts
+# 🎬 AutoShorts for YouTube - Auto Scroll YouTube Shorts
 
-A lightweight, open-source browser extension (**Chrome, Edge, and Firefox**) that automatically scrolls to the next YouTube Short as soon as the current video finishes playing completely.
+A lightweight, open-source browser extension for **Chromium-based browsers** (Chrome, Edge, Brave, Opera, Vivaldi, etc.) and **Firefox** that automatically scrolls to the next YouTube Short as soon as the current video finishes playing completely.
 
 ---
 
@@ -15,6 +15,14 @@ A lightweight, open-source browser extension (**Chrome, Edge, and Firefox**) tha
 
 ---
 
+## 📥 Official Downloads
+
+* **Microsoft Edge (Edge Add-ons):** [https://microsoftedge.microsoft.com/addons/detail/ngapdmnhbhgnbflghinpolphgighpalg](https://microsoftedge.microsoft.com/addons/detail/ngapdmnhbhgnbflghinpolphgighpalg)
+* **Mozilla Firefox (Firefox Add-ons / AMO):** [https://addons.mozilla.org/en-US/firefox/addon/autoshorts-for-youtube/](https://addons.mozilla.org/en-US/firefox/addon/autoshorts-for-youtube/)
+* **Chrome & Other Chromium Browsers:** Manual installation below.
+
+---
+
 ## 🚀 Manual Installation (Developer Mode)
 
 1. Download or clone this repository:
@@ -22,8 +30,8 @@ A lightweight, open-source browser extension (**Chrome, Edge, and Firefox**) tha
    git clone https://github.com/renan-rs/autoshorts
    ```
 
-### Google Chrome / Microsoft Edge:
-1. Open `chrome://extensions` (Chrome) or `edge://extensions` (Edge).
+### Chromium Browsers (Chrome, Edge, Brave, etc.):
+1. Open `chrome://extensions` (Chrome), `edge://extensions` (Edge), or `brave://extensions` (Brave).
 2. Enable **Developer mode** in the top corner.
 3. Click **Load unpacked** and select the project folder.
 
